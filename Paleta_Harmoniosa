@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paleta Harmoniosa</title>
+    <style>
+        /* Paleta de cores */
+        :root {
+            --cor-primaria: #1B3B5F;   /* Azul petróleo */
+            --cor-secundaria: #E8DAB2; /* Bege claro */
+            --cor-destaque: #D96C06;   /* Laranja queimado */
+            --cor-texto: #F5F5F5;      /* Texto claro */
+            --cor-fundo: #F1F1F1;      /* Fundo geral */
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: var(--cor-fundo);
+        }
+
+        header {
+            background-color: var(--cor-primaria);
+            color: var(--cor-texto);
+            text-align: center;
+            padding: 1rem;
+        }
+
+        main {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 1rem;
+            gap: 1rem;
+        }
+
+        section {
+            flex: 3;
+            background-color: var(--cor-secundaria);
+            padding: 1rem;
+            border-radius: 8px;
+        }
+
+        aside {
+            flex: 1;
+            background-color: var(--cor-destaque);
+            color: var(--cor-texto);
+            padding: 1rem;
+            border-radius: 8px;
+        }
+
+        footer {
+            background-color: var(--cor-primaria);
+            color: var(--cor-texto);
+            text-align: center;
+            padding: 1rem;
+            margin-top: 1rem;
+        }
+
+        button {
+            background-color: var(--cor-primaria);
+            color: var(--cor-texto);
+            padding: 0.6rem 1rem;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 0.5rem;
+        }
+
+        button:hover {
+            background-color: var(--cor-destaque);
+        }
+
+        a {
+            color: var(--cor-primaria);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Meu Site Harmonioso</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Seção Principal</h2>
+            <p>Este é o conteúdo principal da página. Aqui você pode adicionar textos, imagens e outros elementos.</p>
+            <button>Saiba Mais</button>
+            <p>Visite o <a href="#">nosso portfólio</a> para ver mais.</p>
+        </section>
+
+        <aside>
+            <h2>Barra Lateral</h2>
+            <p>Conteúdo adicional ou informativo pode ficar aqui.</p>
+            <button>Contato</button>
+        </aside>
+    </main>
+
+    <footer>
+        <p>© 2025 - Meu Site Harmonioso</p>
+    </footer>
+
+</body>
+</html>
+
